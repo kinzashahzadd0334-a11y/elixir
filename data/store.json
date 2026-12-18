@@ -1,0 +1,682 @@
+{
+  "products": [
+    {
+      "id": "elx-01",
+      "slug": "royal-oud",
+      "name": "Royal Oud",
+      "subtitle": "Extrait de Parfum · Aged Agarwood & Saffron",
+      "audience": "Unisex",
+      "family": "Oud",
+      "collection": "oud",
+      "originalPrice": 28500,
+      "discountedPrice": 24500,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_royal_oud_1797334416434.jpg",
+        "/src/assets/images/story_atelier_craft_1797334416026.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Kashmiri Saffron",
+            "Pink Peppercorn",
+            "Calabrian Bergamot"
+          ],
+          "description": "A spiced golden opening where crimson saffron threads meet crisp citrus zest.",
+          "botanicalOrigin": "Pampore & Reggio Calabria",
+          "accentHex": "#C6A46C"
+        },
+        "heart": {
+          "ingredients": [
+            "Assam Agarwood",
+            "Turkish Rose",
+            "Olibanum Incense"
+          ],
+          "description": "Deep smoky oud wood softened by crimson petals and sacred temple resin.",
+          "botanicalOrigin": "Assam Valley & Isparta",
+          "accentHex": "#7A4B2A"
+        },
+        "base": {
+          "ingredients": [
+            "Black Ambergris",
+            "Mysore Sandalwood",
+            "Madagascar Vanilla"
+          ],
+          "description": "A velvet skin-scent trail lasting well beyond midnight with warm woody depth.",
+          "botanicalOrigin": "Karnataka & Sava",
+          "accentHex": "#2C1D14"
+        }
+      },
+      "description": "Royal Oud commands presence without raising its voice. Crafted around ethically harvested aged agarwood oil, it opens with radiant saffron before settling into smoked incense, dark rose, and polished sandalwood.",
+      "craftStory": "Macerated for 14 weeks in cool emerald-glass vessels to marry volatile spice aromatics with dense resinous oud.",
+      "rating": 4.9,
+      "reviewCount": 142,
+      "stock": 18,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "concentration": "28% Extrait de Parfum",
+      "longevityHours": "12–14 Hours",
+      "sillage": "Enormous",
+      "scentProfiles": [
+        "Spicy",
+        "Woody"
+      ],
+      "occasion": "Special",
+      "intensity": "Bold",
+      "bottle3D": {
+        "liquidColor": "#8B4513",
+        "glassTint": "#FFF6E8",
+        "capStyle": "cylinder",
+        "capMetal": "champagne",
+        "silhouette": "architectural",
+        "labelTone": "obsidian"
+      },
+      "createdAt": "2026-01-15"
+    },
+    {
+      "id": "elx-02",
+      "slug": "velvet-rose",
+      "name": "Velvet Rose",
+      "subtitle": "Eau de Parfum Intense · Damask Rose & Cashmere",
+      "audience": "Women",
+      "family": "Floral",
+      "collection": "floral",
+      "originalPrice": 22000,
+      "discountedPrice": 18900,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_velvet_rose_1797334415651.jpg",
+        "/src/assets/images/perfume_crystal_bloom_1797334415080.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Lychee Dew",
+            "Mandarin Blossom",
+            "Crushed Red Currant"
+          ],
+          "description": "Luminous orchard fruit brushed over crisp morning citrus leaves.",
+          "botanicalOrigin": "Sicily & Loire Valley",
+          "accentHex": "#D8A29E"
+        },
+        "heart": {
+          "ingredients": [
+            "Damask Rose Centifolia",
+            "Peony Silk",
+            "Clove Bud"
+          ],
+          "description": "Lush, dark-crimson velvet petals steeped in delicate warm spice.",
+          "botanicalOrigin": "Grasse & Kazanlak",
+          "accentHex": "#8E354A"
+        },
+        "base": {
+          "ingredients": [
+            "Cashmere Wood",
+            "White Musk",
+            "Roasted Tonka Bean"
+          ],
+          "description": "A supple, enveloping embrace reminiscent of warm silk against skin.",
+          "botanicalOrigin": "Orinoco & Grasse",
+          "accentHex": "#5C3A31"
+        }
+      },
+      "description": "Neither powdery nor overly sweet, Velvet Rose captures the intoxicating moment a dark Damask rose opens after evening rain — draped in spiced cashmere wood and luminous skin musks.",
+      "craftStory": "Each 50ml flacon preserves the cold-enfleurage essence of over four hundred hand-picked morning roses.",
+      "rating": 4.8,
+      "reviewCount": 118,
+      "stock": 26,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "concentration": "22% Eau de Parfum Intense",
+      "longevityHours": "9–11 Hours",
+      "sillage": "Strong",
+      "scentProfiles": [
+        "Floral",
+        "Sweet"
+      ],
+      "occasion": "Versatile",
+      "intensity": "Balanced",
+      "bottle3D": {
+        "liquidColor": "#C97B63",
+        "glassTint": "#FFF4F0",
+        "capStyle": "faceted",
+        "capMetal": "champagne",
+        "silhouette": "faceted",
+        "labelTone": "ivory"
+      },
+      "createdAt": "2026-02-10"
+    },
+    {
+      "id": "elx-03",
+      "slug": "midnight-amber",
+      "name": "Midnight Amber",
+      "subtitle": "Extrait de Parfum · Labdanum & Smoked Vanilla",
+      "audience": "Unisex",
+      "family": "Amber",
+      "collection": "exclusive",
+      "originalPrice": 26500,
+      "discountedPrice": 23500,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_midnight_amber_1797334416042.jpg",
+        "/src/assets/images/perfume_royal_oud_1797334416434.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Green Cardamom",
+            "Bitter Orange Peel",
+            "Elemi Resin"
+          ],
+          "description": "Effervescent green spice cutting through caramelized citrus rind.",
+          "botanicalOrigin": "Guatemala & Seville",
+          "accentHex": "#C6A46C"
+        },
+        "heart": {
+          "ingredients": [
+            "Andalusian Labdanum",
+            "Benzoin Siam",
+            "Cinnamon Bark"
+          ],
+          "description": "Molten golden resin radiating nocturnal warmth and honeyed spice.",
+          "botanicalOrigin": "Andalusia & Laos",
+          "accentHex": "#9E6124"
+        },
+        "base": {
+          "ingredients": [
+            "Smoked Bourbon Vanilla",
+            "Patchouli Heart",
+            "Guaiac Wood"
+          ],
+          "description": "Velvety dark amber with a subtle charred-wood signature.",
+          "botanicalOrigin": "Reunion Island & Paraguay",
+          "accentHex": "#123B32"
+        }
+      },
+      "description": "Housed in smoky emerald glass, Midnight Amber balances glowing Andalusian labdanum with green cardamom and roasted bourbon vanilla — magnetic after dusk.",
+      "craftStory": "Infused with aged resinoids poured warm and filtered at sub-zero temperatures for jewel-like clarity.",
+      "rating": 4.9,
+      "reviewCount": 94,
+      "stock": 12,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "concentration": "26% Extrait de Parfum",
+      "longevityHours": "12+ Hours",
+      "sillage": "Strong",
+      "scentProfiles": [
+        "Spicy",
+        "Sweet"
+      ],
+      "occasion": "Special",
+      "intensity": "Bold",
+      "bottle3D": {
+        "liquidColor": "#B57B2E",
+        "glassTint": "#B9D6C9",
+        "capStyle": "crown",
+        "capMetal": "antique-gold",
+        "silhouette": "faceted",
+        "labelTone": "emerald"
+      },
+      "createdAt": "2026-09-01"
+    },
+    {
+      "id": "elx-04",
+      "slug": "golden-musk",
+      "name": "Golden Musk",
+      "subtitle": "Eau de Parfum · Ambrette Seed & Warm Iris",
+      "audience": "Unisex",
+      "family": "Fresh",
+      "collection": "signature",
+      "originalPrice": 17500,
+      "discountedPrice": 14900,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_crystal_bloom_1797334415080.jpg",
+        "/src/assets/images/perfume_velvet_rose_1797334415651.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "White Pear",
+            "Amalfi Lemon",
+            "Aldehydic Mist"
+          ],
+          "description": "Sunlit linen and crisp orchard air with effortless luminosity.",
+          "botanicalOrigin": "Amalfi & Provence",
+          "accentHex": "#E0C794"
+        },
+        "heart": {
+          "ingredients": [
+            "Peruvian Ambrette",
+            "Florentine Orris",
+            "Mimosa"
+          ],
+          "description": "Botanical skin musk enriched by buttery three-year-aged iris root.",
+          "botanicalOrigin": "Tuscany & Peru",
+          "accentHex": "#C6A46C"
+        },
+        "base": {
+          "ingredients": [
+            "Golden Ambroxan",
+            "White Cedar",
+            "Sandalwood Cream"
+          ],
+          "description": "An intimate, clean second-skin aura that adapts to natural warmth.",
+          "botanicalOrigin": "Virginia & Australia",
+          "accentHex": "#8E7A5C"
+        }
+      },
+      "description": "Designed as an intimate skin signature, Golden Musk pairs botanical ambrette seed with Florentine orris butter and creamy sandalwood for quiet, radiant sophistication.",
+      "craftStory": "Formulated around natural vegetal musks and aged iris rhizomes for effortless daily wear.",
+      "rating": 4.7,
+      "reviewCount": 87,
+      "stock": 32,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "concentration": "18% Eau de Parfum",
+      "longevityHours": "7–9 Hours",
+      "sillage": "Moderate",
+      "scentProfiles": [
+        "Fresh",
+        "Sweet"
+      ],
+      "occasion": "Everyday",
+      "intensity": "Subtle",
+      "bottle3D": {
+        "liquidColor": "#E5C484",
+        "glassTint": "#FFFFFF",
+        "capStyle": "cylinder",
+        "capMetal": "champagne",
+        "silhouette": "architectural",
+        "labelTone": "ivory"
+      },
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": "elx-05",
+      "slug": "noir-essence",
+      "name": "Noir Essence",
+      "subtitle": "Extrait de Parfum · Black Leather & Vetiver",
+      "audience": "Men",
+      "family": "Woody",
+      "collection": "signature",
+      "originalPrice": 24500,
+      "discountedPrice": 21500,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_midnight_amber_1797334416042.jpg",
+        "/src/assets/images/perfume_royal_oud_1797334416434.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Black Pepper",
+            "Juniper Berry",
+            "Grapefruit Zest"
+          ],
+          "description": "Crisp aromatic spice cutting a sharp nocturnal silhouette.",
+          "botanicalOrigin": "Malabar & Croatia",
+          "accentHex": "#5B645D"
+        },
+        "heart": {
+          "ingredients": [
+            "Smoked Suede",
+            "Clary Sage",
+            "Violet Leaf"
+          ],
+          "description": "Supple dark leather threaded with cool herbal minerality.",
+          "botanicalOrigin": "Provence & Egypt",
+          "accentHex": "#2F3832"
+        },
+        "base": {
+          "ingredients": [
+            "Haitian Vetiver",
+            "Birch Tar",
+            "Dark Oakmoss"
+          ],
+          "description": "Architectural earthiness anchored by smoky woods and dry moss.",
+          "botanicalOrigin": "Les Cayes & Balkans",
+          "accentHex": "#171916"
+        }
+      },
+      "description": "Tailored and razor-sharp, Noir Essence pairs dark juniper and black pepper with brushed suede and Haitian vetiver — modern evening elegance in liquid form.",
+      "craftStory": "Distilled using fractionated vetiver hearts to remove harshness while preserving smoky root character.",
+      "rating": 4.8,
+      "reviewCount": 109,
+      "stock": 21,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "concentration": "24% Extrait de Parfum",
+      "longevityHours": "10–12 Hours",
+      "sillage": "Strong",
+      "scentProfiles": [
+        "Woody",
+        "Spicy"
+      ],
+      "occasion": "Special",
+      "intensity": "Bold",
+      "bottle3D": {
+        "liquidColor": "#4B3A28",
+        "glassTint": "#36453E",
+        "capStyle": "cylinder",
+        "capMetal": "brushed-bronze",
+        "silhouette": "architectural",
+        "labelTone": "obsidian"
+      },
+      "createdAt": "2026-03-22"
+    },
+    {
+      "id": "elx-06",
+      "slug": "white-jasmine",
+      "name": "White Jasmine",
+      "subtitle": "Eau de Parfum · Sambac Blossom & Neroli",
+      "audience": "Women",
+      "family": "Floral",
+      "collection": "floral",
+      "originalPrice": 19500,
+      "discountedPrice": 16800,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_crystal_bloom_1797334415080.jpg",
+        "/src/assets/images/perfume_velvet_rose_1797334415651.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Tunisian Neroli",
+            "Green Mandarin",
+            "Dewy Fig Leaf"
+          ],
+          "description": "Sunlit Mediterranean courtyard breeze with crisp green vitality.",
+          "botanicalOrigin": "Nabeul & Sicily",
+          "accentHex": "#84A38D"
+        },
+        "heart": {
+          "ingredients": [
+            "Jasmine Sambac",
+            "Tuberose Absolute",
+            "Ylang-Ylang"
+          ],
+          "description": "Creamy night-blooming white petals captured at peak nocturnal fragrance.",
+          "botanicalOrigin": "Madurai & Comoros",
+          "accentHex": "#EFE8D8"
+        },
+        "base": {
+          "ingredients": [
+            "White Honey",
+            "Silk Musk",
+            "Blonde Cedar"
+          ],
+          "description": "Soft golden nectar melting seamlessly into clean timber.",
+          "botanicalOrigin": "Atlas Mountains",
+          "accentHex": "#C6A46C"
+        }
+      },
+      "description": "Radiant yet sensual, White Jasmine captures twilight petals of Indian Jasmine Sambac lifted by Tunisian neroli and wrapped in delicate white honey.",
+      "craftStory": "Harvested by hand before sunrise when jasmine blossoms release their highest concentration of indole-free radiance.",
+      "rating": 4.7,
+      "reviewCount": 76,
+      "stock": 24,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "concentration": "20% Eau de Parfum",
+      "longevityHours": "8–10 Hours",
+      "sillage": "Moderate",
+      "scentProfiles": [
+        "Floral",
+        "Fresh"
+      ],
+      "occasion": "Everyday",
+      "intensity": "Balanced",
+      "bottle3D": {
+        "liquidColor": "#EFE0BC",
+        "glassTint": "#FFFFFF",
+        "capStyle": "faceted",
+        "capMetal": "champagne",
+        "silhouette": "faceted",
+        "labelTone": "ivory"
+      },
+      "createdAt": "2026-08-19"
+    },
+    {
+      "id": "elx-07",
+      "slug": "imperial-woods",
+      "name": "Imperial Woods",
+      "subtitle": "Eau de Parfum · Atlas Cedar & Nutmeg",
+      "audience": "Men",
+      "family": "Woody",
+      "collection": "woody",
+      "originalPrice": 21500,
+      "discountedPrice": 18500,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_royal_oud_1797334416434.jpg",
+        "/src/assets/images/perfume_midnight_amber_1797334416042.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Sicilian Bergamot",
+            "Crushed Cypress",
+            "Nutmeg"
+          ],
+          "description": "Crisp alpine needles warmed by freshly grated aromatic spice.",
+          "botanicalOrigin": "Tuscany & Banda Islands",
+          "accentHex": "#5A7363"
+        },
+        "heart": {
+          "ingredients": [
+            "Atlas Cedarwood",
+            "Papyrus",
+            "Roasted Coffee"
+          ],
+          "description": "Dry architectural timber layered with parchment and dark roast.",
+          "botanicalOrigin": "Morocco & Ethiopia",
+          "accentHex": "#7A5438"
+        },
+        "base": {
+          "ingredients": [
+            "Australian Sandalwood",
+            "Amberwood",
+            "Vetiver Root"
+          ],
+          "description": "Smooth, grounding warmth built for boardrooms and late evenings.",
+          "botanicalOrigin": "Western Australia",
+          "accentHex": "#2B241D"
+        }
+      },
+      "description": "A study in dry architectural timber. Imperial Woods marries Moroccan Atlas cedar and cypress with spiced nutmeg and dark roasted coffee.",
+      "craftStory": "Aged alongside toasted French oak staves to amplify natural cedar lactones.",
+      "rating": 4.8,
+      "reviewCount": 83,
+      "stock": 19,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "concentration": "21% Eau de Parfum",
+      "longevityHours": "9–11 Hours",
+      "sillage": "Moderate",
+      "scentProfiles": [
+        "Woody",
+        "Fresh"
+      ],
+      "occasion": "Everyday",
+      "intensity": "Balanced",
+      "bottle3D": {
+        "liquidColor": "#9D6234",
+        "glassTint": "#F2EBE0",
+        "capStyle": "cylinder",
+        "capMetal": "antique-gold",
+        "silhouette": "architectural",
+        "labelTone": "emerald"
+      },
+      "createdAt": "2026-04-12"
+    },
+    {
+      "id": "elx-08",
+      "slug": "crystal-bloom",
+      "name": "Crystal Bloom",
+      "subtitle": "Eau de Parfum · Bergamot & White Tea",
+      "audience": "Unisex",
+      "family": "Fresh",
+      "collection": "fresh",
+      "originalPrice": 16500,
+      "discountedPrice": 14200,
+      "sizes": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "images": [
+        "/src/assets/images/perfume_crystal_bloom_1797334415080.jpg",
+        "/src/assets/images/hero_elixir_campaign_1797334415993.jpg"
+      ],
+      "notes": {
+        "top": {
+          "ingredients": [
+            "Yuzu Peel",
+            "Green Bergamot",
+            "Crushed Mint"
+          ],
+          "description": "Sparkling botanical freshness reminiscent of chilled mineral water.",
+          "botanicalOrigin": "Kochi & Calabria",
+          "accentHex": "#8FB59B"
+        },
+        "heart": {
+          "ingredients": [
+            "Silver Needle White Tea",
+            "Magnolia",
+            "Lotus Petal"
+          ],
+          "description": "Airy translucent blossoms infused into delicate steamed tea leaves.",
+          "botanicalOrigin": "Fujian & Kyoto",
+          "accentHex": "#D7D2C3"
+        },
+        "base": {
+          "ingredients": [
+            "Driftwood",
+            "Clean Vetiver",
+            "Crystal Musk"
+          ],
+          "description": "Crisp mineral poise that stays effortless even in warm climates.",
+          "botanicalOrigin": "Grasse",
+          "accentHex": "#6F7D74"
+        }
+      },
+      "description": "Luminous, crisp, and weightless. Crystal Bloom brings together Japanese yuzu, Silver Needle white tea, and translucent magnolia over sun-bleached driftwood.",
+      "craftStory": "Cold-pressed citrus essences preserve bright zest facets without heat degradation.",
+      "rating": 4.7,
+      "reviewCount": 64,
+      "stock": 29,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "concentration": "18% Eau de Parfum",
+      "longevityHours": "6–8 Hours",
+      "sillage": "Intimate",
+      "scentProfiles": [
+        "Fresh",
+        "Floral"
+      ],
+      "occasion": "Everyday",
+      "intensity": "Subtle",
+      "bottle3D": {
+        "liquidColor": "#DCE3D5",
+        "glassTint": "#FFFFFF",
+        "capStyle": "cylinder",
+        "capMetal": "champagne",
+        "silhouette": "apothecary",
+        "labelTone": "ivory"
+      },
+      "createdAt": "2026-11-02"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ELX-2026-1042",
+      "createdAt": "2026-12-11T14:22:00Z",
+      "customer": {
+        "name": "Farah Siddiqui",
+        "phone": "+92 300 4128901",
+        "email": "farah.siddiqui@example.com",
+        "address": "House 14-B, Gulberg III",
+        "city": "Lahore",
+        "postalCode": "54660"
+      },
+      "items": [
+        {
+          "productId": "elx-01",
+          "productName": "Royal Oud",
+          "size": "50ml",
+          "quantity": 1,
+          "unitPrice": 24500,
+          "lineTotal": 24500
+        }
+      ],
+      "subtotal": 24500,
+      "discount": 0,
+      "shipping": 0,
+      "total": 24500,
+      "paymentMethod": "Cash on Delivery",
+      "paymentNote": "Sample historical order — Cash on Delivery",
+      "status": "Delivered"
+    },
+    {
+      "id": "ELX-2026-1048",
+      "createdAt": "2026-12-13T18:05:00Z",
+      "customer": {
+        "name": "Bilal Raza",
+        "phone": "+92 321 8894321",
+        "email": "bilal.raza@example.com",
+        "address": "Suite 402, Clifton Block 4",
+        "city": "Karachi",
+        "postalCode": "75600"
+      },
+      "items": [
+        {
+          "productId": "elx-05",
+          "productName": "Noir Essence",
+          "size": "100ml",
+          "quantity": 1,
+          "unitPrice": 31800,
+          "lineTotal": 31800
+        }
+      ],
+      "subtotal": 31800,
+      "discount": 0,
+      "shipping": 0,
+      "total": 31800,
+      "paymentMethod": "Bank Transfer (Demo)",
+      "paymentNote": "Sample historical order — Demo transfer state",
+      "status": "Preparing"
+    }
+  ],
+  "newsletterList": [],
+  "adminPasswordHash": null
+}

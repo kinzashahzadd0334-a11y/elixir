@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/shop</loc><priority>0.9</priority></url>
+  <url><loc>/collections</loc><priority>0.9</priority></url>
+  <url><loc>/finder</loc><priority>0.8</priority></url>
+  <url><loc>/about</loc><priority>0.8</priority></url>
+  <url><loc>/product/royal-oud</loc><priority>0.8</priority></url>
+  <url><loc>/product/velvet-rose</loc><priority>0.8</priority></url>
+  <url><loc>/product/midnight-amber</loc><priority>0.8</priority></url>
+  <url><loc>/product/golden-musk</loc><priority>0.8</priority></url>
+  <url><loc>/product/noir-essence</loc><priority>0.8</priority></url>
+  <url><loc>/product/white-jasmine</loc><priority>0.8</priority></url>
+  <url><loc>/product/imperial-woods</loc><priority>0.8</priority></url>
+  <url><loc>/product/crystal-bloom</loc><priority>0.8</priority></url>
+</urlset>

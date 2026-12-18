@@ -1,0 +1,6 @@
+{
+  "name": "ÉLIXIR — Haute Parfumerie",
+  "description": "Luxury fragrance house offering signature ouds, velvet florals, and amber extraits with interactive 3D flacon inspection and personalized scent discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
